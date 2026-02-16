@@ -213,5 +213,20 @@ namespace SimuladorMaquinaTuring
             txtParametro.Text = MaquinaTuring.Blanco.ToString();
             txtParametro.Focus();
         }
+
+        private void label7_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label9_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lstPrograma_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
