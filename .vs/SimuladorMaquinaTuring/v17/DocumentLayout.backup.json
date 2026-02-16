@@ -3,7 +3,7 @@
   "WorkspaceRootPath": "C:\\Users\\cesar\\Source\\Repos\\RaulMaquinaturing\\mt-raul\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{46993899-06FA-421A-8C48-7C39B20C8C2D}|SimuladorMaquinaTuring\\SimuladorMaquinaTuring.csproj|C:\\Users\\cesar\\Source\\Repos\\RaulMaquinaturing\\mt-raul\\simuladormaquinaturing\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{46993899-06FA-421A-8C48-7C39B20C8C2D}|SimuladorMaquinaTuring\\SimuladorMaquinaTuring.csproj|c:\\users\\cesar\\source\\repos\\raulmaquinaturing\\mt-raul\\simuladormaquinaturing\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{46993899-06FA-421A-8C48-7C39B20C8C2D}|SimuladorMaquinaTuring\\SimuladorMaquinaTuring.csproj|solutionrelative:simuladormaquinaturing\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
@@ -11,16 +11,16 @@
       "RelativeMoniker": "D:0:0:{46993899-06FA-421A-8C48-7C39B20C8C2D}|SimuladorMaquinaTuring\\SimuladorMaquinaTuring.csproj|solutionrelative:simuladormaquinaturing\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{46993899-06FA-421A-8C48-7C39B20C8C2D}|SimuladorMaquinaTuring\\SimuladorMaquinaTuring.csproj|c:\\users\\cesar\\source\\repos\\raulmaquinaturing\\mt-raul\\simuladormaquinaturing\\cabezal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{46993899-06FA-421A-8C48-7C39B20C8C2D}|SimuladorMaquinaTuring\\SimuladorMaquinaTuring.csproj|C:\\Users\\cesar\\Source\\Repos\\RaulMaquinaturing\\mt-raul\\simuladormaquinaturing\\cabezal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{46993899-06FA-421A-8C48-7C39B20C8C2D}|SimuladorMaquinaTuring\\SimuladorMaquinaTuring.csproj|solutionrelative:simuladormaquinaturing\\cabezal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{46993899-06FA-421A-8C48-7C39B20C8C2D}|SimuladorMaquinaTuring\\SimuladorMaquinaTuring.csproj|C:\\Users\\cesar\\Source\\Repos\\RaulMaquinaturing\\mt-raul\\simuladormaquinaturing\\cinta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{46993899-06FA-421A-8C48-7C39B20C8C2D}|SimuladorMaquinaTuring\\SimuladorMaquinaTuring.csproj|solutionrelative:simuladormaquinaturing\\cinta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{46993899-06FA-421A-8C48-7C39B20C8C2D}|SimuladorMaquinaTuring\\SimuladorMaquinaTuring.csproj|C:\\Users\\cesar\\Source\\Repos\\RaulMaquinaturing\\mt-raul\\simuladormaquinaturing\\maquinaturing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{46993899-06FA-421A-8C48-7C39B20C8C2D}|SimuladorMaquinaTuring\\SimuladorMaquinaTuring.csproj|solutionrelative:simuladormaquinaturing\\maquinaturing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46993899-06FA-421A-8C48-7C39B20C8C2D}|SimuladorMaquinaTuring\\SimuladorMaquinaTuring.csproj|C:\\Users\\cesar\\Source\\Repos\\RaulMaquinaturing\\mt-raul\\simuladormaquinaturing\\cinta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46993899-06FA-421A-8C48-7C39B20C8C2D}|SimuladorMaquinaTuring\\SimuladorMaquinaTuring.csproj|solutionrelative:simuladormaquinaturing\\cinta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -48,7 +48,7 @@
               "RelativeDocumentMoniker": "SimuladorMaquinaTuring\\Form1.cs",
               "ToolTip": "C:\\Users\\cesar\\Source\\Repos\\RaulMaquinaturing\\mt-raul\\SimuladorMaquinaTuring\\Form1.cs*",
               "RelativeToolTip": "SimuladorMaquinaTuring\\Form1.cs*",
-              "ViewState": "AgIAADQAAAAAAAAAAAAUwEMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAOIAAAAAAAAAAADwv/MAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-12T17:24:52.127Z",
               "EditorCaption": ""
@@ -61,34 +61,36 @@
               "RelativeDocumentMoniker": "SimuladorMaquinaTuring\\Cabezal.cs",
               "ToolTip": "C:\\Users\\cesar\\Source\\Repos\\RaulMaquinaturing\\mt-raul\\SimuladorMaquinaTuring\\Cabezal.cs",
               "RelativeToolTip": "SimuladorMaquinaTuring\\Cabezal.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAowBYAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wBMAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-12T17:03:34.959Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Cinta.cs",
               "DocumentMoniker": "C:\\Users\\cesar\\Source\\Repos\\RaulMaquinaturing\\mt-raul\\SimuladorMaquinaTuring\\Cinta.cs",
               "RelativeDocumentMoniker": "SimuladorMaquinaTuring\\Cinta.cs",
               "ToolTip": "C:\\Users\\cesar\\Source\\Repos\\RaulMaquinaturing\\mt-raul\\SimuladorMaquinaTuring\\Cinta.cs",
               "RelativeToolTip": "SimuladorMaquinaTuring\\Cinta.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAIwB0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-12T17:03:08.465Z"
+              "WhenOpened": "2026-02-12T17:03:08.465Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "MaquinaTuring.cs",
               "DocumentMoniker": "C:\\Users\\cesar\\Source\\Repos\\RaulMaquinaturing\\mt-raul\\SimuladorMaquinaTuring\\MaquinaTuring.cs",
               "RelativeDocumentMoniker": "SimuladorMaquinaTuring\\MaquinaTuring.cs",
               "ToolTip": "C:\\Users\\cesar\\Source\\Repos\\RaulMaquinaturing\\mt-raul\\SimuladorMaquinaTuring\\MaquinaTuring.cs",
               "RelativeToolTip": "SimuladorMaquinaTuring\\MaquinaTuring.cs",
-              "ViewState": "AgIAAEMAAAAAAAAAAAAUwEwAAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA4wBoAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-12T17:00:49.793Z"
+              "WhenOpened": "2026-02-12T17:00:49.793Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",

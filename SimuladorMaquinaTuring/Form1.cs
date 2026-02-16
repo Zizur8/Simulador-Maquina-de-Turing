@@ -14,12 +14,28 @@ namespace SimuladorMaquinaTuring
     {
         private MaquinaTuring miMaquina;
 
+        private ToolTip toolTip1 = new ToolTip();
+
         public Form1()
         {
             InitializeComponent();
             miMaquina = new MaquinaTuring();
 
             LlenarOpcionesDeAccion();
+            GenerarTooltips();
+        }
+
+        private void GenerarTooltips() {
+            toolTip1.AutoPopDelay = 5000;
+            toolTip1.InitialDelay = 200;
+            toolTip1.ReshowDelay = 200;
+            toolTip1.ShowAlways = true;
+
+            toolTip1.SetToolTip(txtCadena, "Escribe aquí la cadena inicial de la cinta."); 
+            toolTip1.SetToolTip(txtAlfabeto, "Define el alfabeto de símbolos permitidos, separados por comas.");
+            toolTip1.SetToolTip(numPosicionInicial, "Selecciona la posición inicial del cabezal."); 
+            toolTip1.SetToolTip(btnIniciar, "Inicia la máquina con la configuración actual.");
+            toolTip1.SetToolTip(lstPrograma, "Lista de instrucciones agregadas a la máquina.");
         }
 
         private void LlenarOpcionesDeAccion()
@@ -30,7 +46,7 @@ namespace SimuladorMaquinaTuring
                 "Buscar Derecha Diferente", "Buscar Izquierda Diferente",
                 "Guardar en Variable", "Escribir de Variable", "Salto Condicional"
             });
-            cmbAccion.SelectedIndex = 0; 
+            cmbAccion.SelectedIndex = 0;
         }
         private void ActualizarPantalla()
         {
@@ -82,7 +98,7 @@ namespace SimuladorMaquinaTuring
             {
                 string alfabeto = txtAlfabeto.Text;
                 string cadena = txtCadena.Text;
-                int posInicial = (int)numPosicionInicial.Value; 
+                int posInicial = (int)numPosicionInicial.Value;
 
                 if (string.IsNullOrWhiteSpace(alfabeto)) throw new Exception("El alfabeto no puede estar vacío.");
                 if (string.IsNullOrEmpty(cadena)) cadena = MaquinaTuring.Blanco.ToString();
@@ -90,7 +106,7 @@ namespace SimuladorMaquinaTuring
                 miMaquina.Configurar(cadena, posInicial, alfabeto);
 
                 btnSiguientePaso.Enabled = true;
-                btnEjecutarTodo.Enabled = true; 
+                btnEjecutarTodo.Enabled = true;
 
                 ActualizarPantalla();
 
@@ -120,7 +136,7 @@ namespace SimuladorMaquinaTuring
                     }
                 }
 
-                bool esFinal = chkEstadoFinal.Checked; 
+                bool esFinal = chkEstadoFinal.Checked;
                 miMaquina.AgregarEstado(accion, parametro, esFinal);
                 chkEstadoFinal.Checked = false;
 
@@ -194,7 +210,7 @@ namespace SimuladorMaquinaTuring
             {
                 ProcesarUnPaso();
 
-                
+
                 await Task.Delay(500);
             }
         }
@@ -226,7 +242,6 @@ namespace SimuladorMaquinaTuring
 
         private void lstPrograma_SelectedIndexChanged(object sender, EventArgs e)
         {
-
         }
     }
 }

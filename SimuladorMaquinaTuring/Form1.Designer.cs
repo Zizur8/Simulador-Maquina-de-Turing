@@ -133,7 +133,7 @@
             this.flpCinta.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.flpCinta.Location = new System.Drawing.Point(394, 24);
             this.flpCinta.Name = "flpCinta";
-            this.flpCinta.Size = new System.Drawing.Size(676, 45);
+            this.flpCinta.Size = new System.Drawing.Size(802, 45);
             this.flpCinta.TabIndex = 7;
             // 
             // txtLogs
@@ -324,7 +324,7 @@
             this.label13.Name = "label13";
             this.label13.Size = new System.Drawing.Size(137, 16);
             this.label13.TabIndex = 28;
-            this.label13.Text = "3.- Ejecutar Maquina";
+            this.label13.Text = "3.- Ejecutar Máquina";
             // 
             // label14
             // 
@@ -387,7 +387,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.WhiteSmoke;
-            this.ClientSize = new System.Drawing.Size(1111, 585);
+            this.ClientSize = new System.Drawing.Size(1208, 585);
             this.Controls.Add(this.groupBox3);
             this.Controls.Add(this.groupBox2);
             this.Controls.Add(this.groupBox1);

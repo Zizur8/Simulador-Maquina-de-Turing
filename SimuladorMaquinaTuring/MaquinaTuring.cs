@@ -24,7 +24,7 @@ namespace SimuladorMaquinaTuring
         public bool Fallo { get; private set; }
         public bool Aceptado { get; private set; } 
 
-        private const int LIMITE_BUSQUEDA = 10;
+        private const int LIMITE_BUSQUEDA = 20;
 
         public const char Blanco = '∆';
 
