@@ -1,0 +1,22 @@
+C:\Users\Raul Adriell Zavala\Source\Repos\Simulador-Maquina-de-Turing\SimuladorMaquinaTuring\bin\Debug\SimuladorMaquinaTuring.exe.config
+C:\Users\Raul Adriell Zavala\Source\Repos\Simulador-Maquina-de-Turing\SimuladorMaquinaTuring\bin\Debug\SimuladorMaquinaTuring.exe
+C:\Users\Raul Adriell Zavala\Source\Repos\Simulador-Maquina-de-Turing\SimuladorMaquinaTuring\bin\Debug\SimuladorMaquinaTuring.pdb
+C:\Users\Raul Adriell Zavala\Source\Repos\Simulador-Maquina-de-Turing\SimuladorMaquinaTuring\obj\Debug\SimuladorMaquinaTuring.csproj.AssemblyReference.cache
+C:\Users\Raul Adriell Zavala\Source\Repos\Simulador-Maquina-de-Turing\SimuladorMaquinaTuring\obj\Debug\SimuladorMaquinaTuring.Form1.resources
+C:\Users\Raul Adriell Zavala\Source\Repos\Simulador-Maquina-de-Turing\SimuladorMaquinaTuring\obj\Debug\SimuladorMaquinaTuring.Properties.Resources.resources
+C:\Users\Raul Adriell Zavala\Source\Repos\Simulador-Maquina-de-Turing\SimuladorMaquinaTuring\obj\Debug\SimuladorMaquinaTuring.csproj.GenerateResource.cache
+C:\Users\Raul Adriell Zavala\Source\Repos\Simulador-Maquina-de-Turing\SimuladorMaquinaTuring\obj\Debug\SimuladorMaquinaTuring.csproj.CoreCompileInputs.cache
+C:\Users\Raul Adriell Zavala\Source\Repos\Simulador-Maquina-de-Turing\SimuladorMaquinaTuring\obj\Debug\SimuladorMaquinaTuring.exe
+C:\Users\Raul Adriell Zavala\Source\Repos\Simulador-Maquina-de-Turing\SimuladorMaquinaTuring\obj\Debug\SimuladorMaquinaTuring.pdb
+C:\Users\Raul Adriell Zavala\Source\Repos\Simulador-Maquina-de-Turing\SimuladorMaquinaTuring\obj\Debug\SimuladorMaquinaTuring.exe.config
+C:\Users\cesar\Source\Repos\RaulMaquinaturing\mt-raul\SimuladorMaquinaTuring\bin\Debug\SimuladorMaquinaTuring.exe.config
+C:\Users\cesar\Source\Repos\RaulMaquinaturing\mt-raul\SimuladorMaquinaTuring\bin\Debug\SimuladorMaquinaTuring.exe
+C:\Users\cesar\Source\Repos\RaulMaquinaturing\mt-raul\SimuladorMaquinaTuring\bin\Debug\SimuladorMaquinaTuring.pdb
+C:\Users\cesar\Source\Repos\RaulMaquinaturing\mt-raul\SimuladorMaquinaTuring\obj\Debug\SimuladorMaquinaTuring.csproj.AssemblyReference.cache
+C:\Users\cesar\Source\Repos\RaulMaquinaturing\mt-raul\SimuladorMaquinaTuring\obj\Debug\SimuladorMaquinaTuring.exe.config
+C:\Users\cesar\Source\Repos\RaulMaquinaturing\mt-raul\SimuladorMaquinaTuring\obj\Debug\SimuladorMaquinaTuring.Form1.resources
+C:\Users\cesar\Source\Repos\RaulMaquinaturing\mt-raul\SimuladorMaquinaTuring\obj\Debug\SimuladorMaquinaTuring.Properties.Resources.resources
+C:\Users\cesar\Source\Repos\RaulMaquinaturing\mt-raul\SimuladorMaquinaTuring\obj\Debug\SimuladorMaquinaTuring.csproj.GenerateResource.cache
+C:\Users\cesar\Source\Repos\RaulMaquinaturing\mt-raul\SimuladorMaquinaTuring\obj\Debug\SimuladorMaquinaTuring.csproj.CoreCompileInputs.cache
+C:\Users\cesar\Source\Repos\RaulMaquinaturing\mt-raul\SimuladorMaquinaTuring\obj\Debug\SimuladorMaquinaTuring.exe
+C:\Users\cesar\Source\Repos\RaulMaquinaturing\mt-raul\SimuladorMaquinaTuring\obj\Debug\SimuladorMaquinaTuring.pdb
